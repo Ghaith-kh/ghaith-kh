@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
-<title id="t">Ghaith Khiari, Java software architect</title>
+<title id="t">Ghaith Khiari, Java software architect, AI agents</title>
 <desc id="d">Banking, payments and insurance. A small ghost sits on the right, a nod to the nickname Ghost.</desc>
 <rect width="1200" height="300" rx="18" fill="#10231c"/>
 <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
 <text x="64" y="130" font-size="68" font-weight="700" fill="#f4f7f2">Ghaith Khiari</text>
-<text x="66" y="184" font-size="32" fill="#8fd694">Java software architect</text>
+<text x="66" y="184" font-size="32" fill="#8fd694">Java software architect · AI agents</text>
 <text x="66" y="232" font-size="24" fill="#b9c9c0">Payments, banking and insurance systems</text>
 </g>
 <path d="M930 236V140a70 70 0 0 1 140 0v96l-23-20-24 20-23-20-24 20-23-20z" fill="#f4f7f2"/>

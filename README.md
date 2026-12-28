@@ -1,6 +1,6 @@
-<img src="assets/banner.svg" alt="Ghaith Khiari, Java software architect. Payments, banking and insurance systems." width="100%">
+<img src="assets/profile-banner.svg" alt="Ghaith Khiari, Java software architect, AI agents. Payments, banking and insurance systems." width="100%">
 
-I'm a **Java software architect** with **6+ years** of experience on critical banking and insurance systems. I modernize large Java codebases, design event-driven microservices, and build the shared foundations that keep them consistent.
+I'm a **Java software architect** with **6+ years** of experience on critical banking and insurance systems. I modernize large Java codebases, design event-driven microservices, and build the shared foundations that keep them consistent. I also create **AI agents** and connect them to real business systems.
 
 People call me **Ghost** 👻
 
@@ -10,10 +10,19 @@ People call me **Ghost** 👻
 - **Spring Boot 4:** migrating existing services
 - **Shared foundations:** common libraries and parent POM governance, so services stay aligned
 
+## 🤖 AI and agents
+
+- **Tools for agents:** Model Context Protocol servers in Java that let an AI assistant call business code
+- **Generative AI in products:** assistants grounded in live business data, with rate limits and human approval for sensitive replies
+- **AI in the Java ecosystem:** Spring AI, with models such as Claude, Azure OpenAI and Ollama
+
+**See it in practice:** [Spring-AI-mcp](https://github.com/Ghaith-kh/Spring-AI-mcp) for agent tools, and NoveResto for AI built into a product.
+
 ## 🧭 What I bring
 
 | Area | Where I can help |
 |---|---|
+| **AI integration** | AI agents, MCP servers, LLM features in Java and Node.js applications |
 | **Java modernization** | Migrations across Java 7 to 25, automated refactoring with custom OpenRewrite recipes |
 | **Architecture** | Microservices, DDD, clean and hexagonal architecture, CQRS and event sourcing, API-first design |
 | **Event-driven systems** | Kafka with idempotence, retries and dead letter queues, Resilience4j |
@@ -42,14 +51,15 @@ A learning project exploring a **Spring Cloud** architecture: customer and order
 `Java 17` `Spring Cloud Gateway` `Consul` `OpenFeign` `MapStruct`
 
 ### NoveResto
-A restaurant management SaaS on which I am the **technical lead**. It covers orders, stock, staff, finance and an AI copilot.<br>
-`Next.js` `Node.js` `Express` `PostgreSQL`
+A restaurant management SaaS on which I am the **technical lead**. It covers orders, stock, staff and finance. Its AI features, built on the Claude API, include a copilot that answers from the restaurant's own data, drafted review replies and social media content.<br>
+`Next.js` `Node.js` `Express` `PostgreSQL` `Claude API`
 
 ## 🛠️ Tech stack
 
 <table>
+<tr><td><b>AI and agents</b></td><td><img alt="Spring AI" src="https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white"> <img alt="Model Context Protocol" src="https://img.shields.io/badge/Model_Context_Protocol-1F2937?style=flat-square&logo=modelcontextprotocol&logoColor=white"> <img alt="Claude API" src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white"> <img alt="Azure OpenAI" src="https://img.shields.io/badge/Azure_OpenAI-0072C6?style=flat-square"> <img alt="Ollama" src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white"></td></tr>
 <tr><td><b>Languages</b></td><td><img alt="Java 7 to 25" src="https://img.shields.io/badge/Java_7_to_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E"> <img alt="SQL and PLSQL" src="https://img.shields.io/badge/SQL_and_PLSQL-4A5568?style=flat-square"> <img alt="Groovy" src="https://img.shields.io/badge/Groovy-4298B8?style=flat-square&logo=apachegroovy&logoColor=white"></td></tr>
-<tr><td><b>Backend</b></td><td><img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"> <img alt="Spring Security" src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"> <img alt="Spring Batch" src="https://img.shields.io/badge/Spring_Batch-6DB33F?style=flat-square&logo=spring&logoColor=white"> <img alt="Spring Cloud" src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white"> <img alt="Spring AI" src="https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white"> <img alt="Hibernate" src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white"> <img alt="Axon" src="https://img.shields.io/badge/Axon-2B5B84?style=flat-square"> <img alt="Resilience4j" src="https://img.shields.io/badge/Resilience4j-2F6F4F?style=flat-square"></td></tr>
+<tr><td><b>Backend</b></td><td><img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"> <img alt="Spring Security" src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"> <img alt="Spring Batch" src="https://img.shields.io/badge/Spring_Batch-6DB33F?style=flat-square&logo=spring&logoColor=white"> <img alt="Spring Cloud" src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white"> <img alt="Hibernate" src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white"> <img alt="Axon" src="https://img.shields.io/badge/Axon-2B5B84?style=flat-square"> <img alt="Resilience4j" src="https://img.shields.io/badge/Resilience4j-2F6F4F?style=flat-square"></td></tr>
 <tr><td><b>Messaging and APIs</b></td><td><img alt="Kafka" src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"> <img alt="OpenAPI" src="https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white"></td></tr>
 <tr><td><b>Frontend</b></td><td><img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"> <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"></td></tr>
 <tr><td><b>Data</b></td><td><img alt="Oracle" src="https://img.shields.io/badge/Oracle-C74634?style=flat-square"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"> <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white"></td></tr>
@@ -71,10 +81,10 @@ A restaurant management SaaS on which I am the **technical lead**. It covers ord
 ## 🌱 What I'm exploring
 
 - **COBOL and mainframe:** modernizing legacy code and connecting it to Java through CICS/CTG and copybook parsing
-- **AI in Java:** Spring AI and the Model Context Protocol
+- **Agent design:** richer tools and safer autonomy for AI agents
 
 ## 🤝 Let's work together
 
-I'd like to collaborate on **OpenRewrite recipes**, **Spring Boot starters** and **Java developer tooling**. If you know COBOL-to-Java integration well, I'd love to learn from you.
+I'd like to collaborate on **AI agents**, **OpenRewrite recipes**, **Spring Boot starters** and **Java developer tooling**. If you know COBOL-to-Java integration well, I'd love to learn from you.
 
 <a href="https://www.linkedin.com/in/ghaith-khiari"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a> <a href="https://bsky.app/profile/Ghaith-kh"><img alt="Bluesky" src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white"></a> <a href="https://behance.net/Ghaith"><img alt="Behance" src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white"></a>
