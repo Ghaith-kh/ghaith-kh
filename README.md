@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" alt="Ghaith Khiari, Java / Spring Boot engineer. Payments, banking and insurance systems." width="100%">
 
-I build and modernize Java systems for banks and insurers. Over **6+ years** I have worked with **Société Générale CIB**, **VERMEG** and **LCL**, on payment and life insurance platforms.
+I build and modernize Java systems for banks and insurers. In **6+ years** I have worked with **Société Générale CIB**, **VERMEG** and **LCL**, on payment and life insurance platforms.
 
 People call me **Ghost** 👻
 
